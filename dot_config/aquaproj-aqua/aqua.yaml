@@ -35,7 +35,7 @@ packages:
   - name: dagger/dagger@v0.21.12
   - name: opentofu/opentofu@v1.13.10
   - name: suzuki-shunsuke/pinact@v5.0.2
-  - name: bahdotsh/wrkflw@v0.8.0
+  - name: bahdotsh/wrkflw@v0.9.0
   - name: tofuutils/tenv@v4.16.9
   - name: ast-grep/ast-grep@0.51.3
   - name: fullstorydev/grpcurl@v1.9.4
