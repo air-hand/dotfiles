@@ -15,7 +15,7 @@ usage = '7.5.0'
 "aqua:openai/codex" = "0.172.0"
 #"github:podman-container-tools/podman" = { version = '5.8.3', matching = "podman-remote", rename_exe = "podman" }
 
-"npm:prettier" = "3.10.1"
+"npm:prettier" = "3.10.2"
 "npm:@commitlint/cli" = "21.3.0"
 "npm:@devcontainers/cli" = "0.91.0"
 "npm:conventional-changelog" = "8.1.3"
