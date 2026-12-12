@@ -13,7 +13,7 @@ packages:
   - name: cli/cli@v2.106.1
   - name: nektos/act@v0.2.99
   - name: jqlang/jq@jq-1.8.2
-  - name: kubernetes/kubectl@v1.37.3
+  - name: kubernetes/kubectl@v1.37.4
   - name: helm/helm@v4.3.3
   - name: twistedpair/google-cloud-sdk@562.0.0
   - name: aws/aws-cli@2.43.5
