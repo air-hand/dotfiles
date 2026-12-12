@@ -10,7 +10,7 @@
 #   - all
 registries:
   - type: standard
-    ref: v4.598.0 # renovate: depName=aquaproj/aqua-registry
+    ref: v4.599.0 # renovate: depName=aquaproj/aqua-registry
 packages:
   - name: rhysd/actionlint@v1.7.12
   - name: koalaman/shellcheck@v0.12.0
