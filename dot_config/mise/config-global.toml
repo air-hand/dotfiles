@@ -17,7 +17,7 @@ usage = '7.6.0'
 
 "npm:prettier" = "3.10.3"
 "npm:@commitlint/cli" = "21.3.0"
-"npm:@devcontainers/cli" = "0.92.0"
+"npm:@devcontainers/cli" = "0.93.0"
 "npm:conventional-changelog" = "8.1.3"
 "npm:@github/copilot" = "1.0.129"
 "npm:@playwright/cli" = "0.1.26"
