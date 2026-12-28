@@ -24,6 +24,7 @@ fi
 script_dir="$(cd -P -- "$(dirname -- "$(command -v -- "$0")")" && pwd -P)"
 
 export MY_CHEZMOI_SOURCE=$script_dir
+export PATH="$HOME/.local/bin:$PATH"
 
 set -- init --apply --source="${script_dir}"
 

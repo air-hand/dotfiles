@@ -8,6 +8,9 @@ vscode/
 Makefile
 mkfiles/
 files/
+{{ if not .is_wsl2 -}}
+.local/bin/wslvar
+{{ end -}}
 terraform/
 aqua.yaml
 pyproject.toml
