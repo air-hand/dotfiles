@@ -3,7 +3,10 @@
 
 sudo apt update && sudo apt install -y \
     gnustep-gui-runtime \
+    flatpak \
     ;
+
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo || exit 1
 
 # TODO: https://github.com/microsoft/WSL/issues/8943
 # depends on kernel version, call exe on wsl2 filesystem is soooooooo slowly, so put on windows filesystem.
