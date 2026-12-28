@@ -1,0 +1,12 @@
+#!/bin/sh
+# Read a single Windows environment variable from WSL.
+case ${1-} in
+    ''|[0-9]*|*[!a-zA-Z0-9_]*) echo 'Usage: wslvar NAME' >&2; exit 2 ;;
+esac
+[ "$#" -eq 1 ] || exit 2
+
+exec pwsh.exe -NoLogo -NoProfile -NonInteractive -Command "
+    \$value = [Environment]::GetEnvironmentVariable('$1')
+    if (\$null -eq \$value) { exit 1 }
+    [Console]::OutputEncoding = [Text.UTF8Encoding]::new(\$false)
+    [Console]::Write(\$value + [char]10)"
